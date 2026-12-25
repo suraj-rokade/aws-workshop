@@ -1,1 +1,19 @@
+A. AWS Regions
+1. What is an AWS Region?
+An AWS Region is a separate geographical area around the world where AWS operates its cloud infrastructure.
+
+Each Region contains multiple Availability Zones that allow customers to deploy applications closer to their users and build highly available systems.
+
+Example: If your customers are primarily in India, you might choose the Mumbai Region (ap-south-1) to host your application.
+
+
+2. Why does AWS have multiple Regions?
+AWS operates multiple Regions to provide geographical flexibility, better application performance and business continuity.
+- Low Latency: Host applications closer to users to reduce network delay.
+- Disaster Recovery: Maintain backup infrastructure in another geographical location.
+- Compliance: Meet country-specific regulatory and data protection requirements.
+- Business Continuity: Continue operations even if a geographical area experiences a major disruption.
+- Scalability: Deploy applications across different geographical markets.
+Real-world scenario: A company operates in India and Europe. It can deploy its application in the Mumbai and Frankfurt Regions to serve customers in both markets.
+
 
