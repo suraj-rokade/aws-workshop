@@ -1,0 +1,28 @@
+Slide 1:
+Real-world scenario: A company hosts its application on AWS. Users access the application through the internet, 
+while the application server communicates privately with the database.
+
+Scenario: Enterprise application with hybrid cloud connectivity
+
+Explain the complete architecture:
+1. Users access the application using a domain managed by Route 53.
+2. Route 53 resolves the domain to the Application Load Balancer.
+3. The Load Balancer distributes traffic to EC2 instances.
+4. EC2 instances run inside private or application subnets as designed.
+5. NAT Gateway provides outbound internet connectivity.
+6. Security Groups and NACLs control network traffic.
+7. VPC Endpoints provide private connectivity to supported AWS services.
+8. Transit Gateway connects multiple VPCs.
+9. Direct Connect connects the corporate data center to AWS.
+13. Practical Demonstrations
+No.	Demonstration
+1	Explore Default VPC
+2	Create Custom VPC
+3	Create Public and Private Subnets
+4	Configure Internet Gateway
+5	Configure NAT Gateway
+6	Configure Route Tables
+7	Configure Security Groups
+8	Explore Network ACLs
+9	Configure VPC Peering (concept/demo)
+10	Explore Route 53 Hosted Zones
