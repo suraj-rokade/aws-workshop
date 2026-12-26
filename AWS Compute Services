@@ -1,1 +1,9 @@
+Real-world architecture demonstration
 
+Explain how a real-world application works:
+1. Users access a website.
+2. Application Load Balancer receives requests.
+3. EC2 instances process application traffic.
+4. Auto Scaling launches additional instances when demand increases.
+5. CloudWatch monitors compute resources.
+Then compare how the same application could be deployed using ECS, EKS or Lambda.
